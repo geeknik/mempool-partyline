@@ -1,4 +1,12 @@
 # Migration Guide: v1 to v2
+> [!WARNING]
+> **Historical document only.** This unmaintained experiment has no supported
+> migration path. The feature claims, instructions, support contacts, and
+> roadmap below reflect earlier plans. Do not follow these steps with real
+> data or credentials. See the [security limitations](SECURITY.md).
+
+<details>
+<summary>Original migration guide (2024)</summary>
 
 ## Overview
 
@@ -239,3 +247,6 @@ A: No, message sizes are similar. Padding may add ~10% overhead.
 ---
 
 *Last updated: 2024*
+
+
+</details>
